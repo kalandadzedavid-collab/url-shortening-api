@@ -1,0 +1,178 @@
+@media (min-width: 992px) {
+  header {
+    justify-content: unset;
+    padding: 48px 165px 78px 165px;
+
+    .mob-navbar {
+      display: none;
+    }
+
+    .desk-navbar {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      align-items: center;
+
+      ul {
+        display: flex;
+        list-style: none;
+        gap: 29px;
+        align-items: center;
+
+        li {
+          font-weight: 700;
+          font-size: 15px;
+          color: #9e9aa8;
+        }
+
+        button {
+          border-radius: 28px;
+          border: 0;
+          background-color: #2bd0d0;
+          padding: 9px 23px;
+          font-weight: 700;
+          font-size: 15px;
+          color: #fff;
+        }
+      }
+
+      .left-desk-nav {
+        margin-left: 45px;
+      }
+    }
+  }
+
+  main {
+    .main-top {
+      flex-direction: row-reverse;
+      justify-content: start;
+      padding-left: 165px;
+
+      .main-top-box {
+        text-align: start;
+        padding: 0;
+        max-width: 565px;
+
+        h1 {
+          font-size: 80px;
+          line-height: 90px;
+          letter-spacing: -2px;
+        }
+
+        p {
+          font-size: 22px;
+          letter-spacing: 0.15px;
+          line-height: 36px;
+        }
+      }
+
+      img {
+        width: unset;
+        margin-left: auto;
+      }
+    }
+
+    .shorten {
+      max-width: 1110px !important;
+      flex-direction: row;
+      align-items: center;
+      background-image: url(./imgs/shorten-bck-desk.svg);
+      top: 760px;
+
+      input {
+        width: 769px;
+      }
+
+      button {
+        padding: 18px 40px;
+        width: 188px;
+      }
+    }
+
+    .main-bottom {
+      .main-bot-text {
+        h2 {
+          font-size: 40px;
+          font-weight: 700;
+        }
+
+        p {
+          font-size: 18px;
+          max-width: 540px;
+          justify-self: center;
+        }
+      }
+
+      .main-bot-box {
+        flex-direction: row;
+        justify-content: center;
+        position: relative;
+        height: 355px;
+        gap: 30px;
+
+        #line {
+          position: absolute;
+          rotate: 90deg;
+          top: -370px;
+          left: unset;
+          transform: unset;
+        }
+
+        .card {
+          height: 267px;
+
+          img {
+            left: 32px;
+            transform: unset;
+          }
+
+          h3 {
+            font-size: 22px;
+          }
+
+          p {
+            font-size: 15px;
+            line-height: 26px;
+          }
+        }
+
+        #card1 {
+          align-self: start;
+        }
+
+        #card3 {
+          align-self: end;
+        }
+      }
+    }
+
+    .main-last {
+      h2 {
+        font-size: 40px;
+      }
+
+      button {
+        margin-top: 32px;
+      }
+    }
+  }
+
+  footer {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 71px 165px;
+
+    .footer-nav {
+      flex-direction: row;
+      gap: 76px;
+
+      .nav-part {
+        text-align: start;
+      }
+    }
+
+    .social {
+        align-self: start;
+    }
+  }
+}
